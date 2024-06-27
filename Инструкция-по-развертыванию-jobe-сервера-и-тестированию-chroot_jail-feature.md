@@ -35,7 +35,7 @@ python3 create-chroot-env.py -mk test
 ls /home/jobe/test
 ```
 
-Результат должен быть такой
+Результат должен быть такой:
 ```
 bin  dev  etc  files  lib  lib64  proc  runs  sys  usr
 ```
