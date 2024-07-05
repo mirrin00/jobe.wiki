@@ -89,14 +89,15 @@ python3 -m unittest test_chrootFeature.py
 
 Ожидаемый вывод
 ```
-........#Current directory (student.py): /runs/jobe_oAtiGT
-#Current directory (prog.py): /home/jobe/test/runs/jobe_oAtiGT
+...............#Current directory (student.py): /runs/jobe_6gwsqz
+#Current directory (prog.py): /home/jobe/test/runs/jobe_6gwsqz
 
 ...
 ----------------------------------------------------------------------
-Ran 11 tests in 0.549s
+Ran 18 tests in 2.998s
 
 OK
+
 
 ```
 
